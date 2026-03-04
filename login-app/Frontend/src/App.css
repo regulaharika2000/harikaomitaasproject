@@ -22,7 +22,7 @@ input {
 }
 
 button {
-  
+  padding:"8px 12px"
   background-color: #007bff;
   border: none;
   color: white;
